@@ -1,18 +1,30 @@
-# StockFlow – Retail Inventory Manager
+# ByteStock – Computer Inventory Manager
 
-A modern, full-stack web app for managing a retail store's inventory. Built with **Node.js**, **Express**, and **SQLite** — no cloud setup required. Just clone, install, and run.
+A modern, full-stack inventory management web app targeted for a **computer retail company**. Built with **Node.js**, **Express**, and **SQLite** — no cloud setup required. Just clone, install, and run.
 
 ## Features
 
 - **Dashboard** – at-a-glance stats: total products, total inventory value, low-stock alerts, and category count
-- **Browse products** – paginated table with product name, description, SKU badge, price, quantity, and status indicator
+- **Browse products** – table with product name, description, SKU badge, price, quantity, and status indicator
 - **Add products** – modal form with auto-complete for existing categories
 - **Edit products** – inline edit via the same modal, pre-filled with current data
 - **Update quantity** – dedicated ± stepper modal for quick stock adjustments
 - **Delete products** – confirmation dialog to prevent accidental deletions
 - **Search & filter** – real-time search by name/SKU/description, plus category dropdown filter
 - **Stock status badges** – In Stock / Low Stock (≤ 5) / Out of Stock, colour-coded
-- **Pre-populated database** – 20 products across 11 categories seeded automatically on first run
+- **Pre-populated database** – 20 computer products across 8 categories seeded automatically on first run
+
+### Product Categories
+| Category | Examples |
+|----------|---------|
+| Laptops | Dell XPS 15, MacBook Pro, ThinkPad X1, ASUS ROG |
+| Desktops | HP EliteDesk 800, Apple Mac Mini M2 |
+| Monitors | Samsung Odyssey, LG UltraWide, Dell UltraSharp |
+| Peripherals | Logitech MX Keys, MX Master 3S, Keychron Q1 |
+| Components | Nvidia RTX 4080 Super, AMD Ryzen 9, Corsair DDR5, Noctua cooler |
+| Storage | Samsung 990 Pro NVMe SSD, Seagate IronWolf HDD |
+| Networking | TP-Link Wi-Fi 6E Router |
+| Accessories | Anker USB-C Docking Station |
 
 ## Tech Stack
 
@@ -38,16 +50,10 @@ Then open **http://localhost:3000** in your browser.
 ## Screenshots
 
 ### Dashboard
-![Dashboard](https://github.com/user-attachments/assets/d15ae674-b90d-4c6f-ae72-fae363488a3e)
+![Dashboard](https://github.com/user-attachments/assets/745833bf-3473-4134-88ee-32c81fbd73ff)
 
 ### Products
-![Products](https://github.com/user-attachments/assets/a80117fe-e177-4d75-8bd4-a48a2c9ef118)
-
-### Add Product Modal
-![Add Product](https://github.com/user-attachments/assets/956dfed9-0852-4cd8-9a78-6e9952cb4ef8)
-
-### Update Quantity Modal
-![Update Quantity](https://github.com/user-attachments/assets/f34a8ecb-8f51-433f-8078-27e26910be24)
+![Products](https://github.com/user-attachments/assets/29198a99-6641-42d4-910a-6d169853748a)
 
 ## Project Structure
 
